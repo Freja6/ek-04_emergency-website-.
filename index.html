@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/frontpage.css" />
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <title>Giftig sne – Emergency</title>
+  <script src="js/burger.js"></script>
+  <script src="js/darkmode.js"></script>
+
+</head>
+
+<body>
+  <!-- Sne-overlay -->
+  <svg id="snow-svg" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="50" cy="0" r="2" fill="white">
+      <animate attributeName="cy" from="0" to="400" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="150" cy="-50" r="3" fill="white">
+      <animate attributeName="cy" from="-50" to="400" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="300" cy="-20" r="2.5" fill="white">
+      <animate attributeName="cy" from="-20" to="400" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="450" cy="-30" r="2" fill="white">
+      <animate attributeName="cy" from="-30" to="400" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="550" cy="-10" r="3" fill="white">
+      <animate attributeName="cy" from="-10" to="400" dur="6.5s" repeatCount="indefinite" />
+    </circle>
+  </svg>
+
+  <header>
+    <h1>GIFTIG SNE</h1>
+    <p>Status: Kritisk - undgå udendørs aktivitet</p>
+    <button onclick="toggleDark()">Toggle Dark Mode</button>
+  </header>
+
+  <main>
+    <section id="daily">
+      <article class="daily_card">
+        <h2>Hold dig sikker</h2>
+        <p>Brug infografikken for at forstå risikoniveau og rapportér symptomer via formularen.</p>
+        <a href="infographic.html" class="cta-primary">Se infografik</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Footer: Giftig Sne Emergency
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
